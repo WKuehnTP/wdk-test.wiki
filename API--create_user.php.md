@@ -19,15 +19,15 @@ Create a User (/api/create_user.php)
 </dl>
 
 <dl>
-  <dt>Description:</dt>
-</dl>  
-If an Admin is creating a user ($admin)…
-
-Check if a user is logged in (**F&D**)
-
-Check if **CSRF** is valid (**F&D**)
-
-Otherwise…
+<dt>Description:</dt>
+</dl>
+<dl>
+  <dd>If an Admin is creating a user ($admin)…</dd>
+ <dd> Check if a user is logged in (F&D)</dd>
+ <dd> Check if **CSRF** is valid (F&D)</dd>
+</dl>
+Otherwise
+  
 
 Check if Master Account is set (F&D)
 Check if Registration is enabled (F&D)
