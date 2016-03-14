@@ -18,11 +18,17 @@ Create a User (/api/create_user.php)
   </dd>
 </dl>
 
-<p>
+<dl>
+  <dt>Description:</dt>
+</dl>  
 If an Admin is creating a user ($admin)…
-Check if a user is logged in (F&D)*
-Check if CSRF** is valid (F&D)
+
+Check if a user is logged in (**F&D**)
+
+Check if **CSRF** is valid (**F&D**)
+
 Otherwise…
+
 Check if Master Account is set (F&D)
 Check if Registration is enabled (F&D)
 Check that no user is currently logged in (F&D)
@@ -34,7 +40,6 @@ If this registration is coming from an order ($order)
 Flag as an enrollment order ($enroll)
 If Admin is creating a user…
 $title is required
-</p>
 
 Otherwise…
 $title is default new user title.
