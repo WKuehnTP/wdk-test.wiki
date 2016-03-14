@@ -48,5 +48,6 @@ Otherwise…
 <dd>or if it’s an enrollment order, Do not require an activation email</dd>
 </dl> 
 Otherwise…
-Use the global setting on whether or not an activation email is required.
-Try to create the new user (/models/secure_functions.php:createUser())
+<dl>
+<dd>If not Admin creating the user use the global setting on whether or not an activation email is required.</dd>
+<dd> execute /models/secure_functions.php:createUser() to create new user</dd>
