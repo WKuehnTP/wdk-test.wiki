@@ -1,8 +1,11 @@
 Create a User (/api/create_user.php)
+
 Method: POST
-Required Variables: $user_name, $display_name, $email, $title, $phone, $password, $passwordc,
-Optional Variables: [$comp_name, $comp_type, $comp_site, $referral, $tokenstr, $order, $admin, $add_groups,
-$skip_activation, $primary_group_id, $captcha, $spiderbro, $csrf_token]
+
+**Required Variables:** $user_name, $display_name, $email, $title, $phone, $password, $passwordc,
+
+**Optional Variables:** [$comp_name, $comp_type, $comp_site, $referral, $tokenstr, $order, $admin, $add_groups,
+                         $skip_activation, $primary_group_id, $captcha, $spiderbro, $csrf_token]
 
 If an Admin is creating a user ($admin)…
 Check if a user is logged in (F&D)*
