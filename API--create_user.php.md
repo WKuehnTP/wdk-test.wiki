@@ -49,5 +49,8 @@ Otherwise…
 </dl> 
 Otherwise…
 <dl>
-<dd>If not Admin creating the user use the global setting on whether or not an activation email is required.</dd>
+<dd>If Admin is not creating the user use the global setting on whether or not an activation email is required.</dd>
 <dd> execute /models/secure_functions.php:createUser() to create new user</dd>
+<dd> Create organization, CRM organization, sender profile</dd>
+<dd> Send notification of Account creation</dd>
+</dl>
