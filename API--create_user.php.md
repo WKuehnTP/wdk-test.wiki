@@ -17,6 +17,8 @@ Create a User (/api/create_user.php)
       $add_groups, $skip_activation, $primary_group_id, $captcha, $spiderbro, $csrf_token  
   </dd>
 </dl>
+
+<P
 If an Admin is creating a user ($admin)…
 Check if a user is logged in (F&D)*
 Check if CSRF** is valid (F&D)
@@ -32,6 +34,8 @@ If this registration is coming from an order ($order)
 Flag as an enrollment order ($enroll)
 If Admin is creating a user…
 $title is required
+/p>
+
 Otherwise…
 $title is default new user title.
 If there are any errors in the variables…
