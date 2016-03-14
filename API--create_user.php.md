@@ -1,73 +1,19 @@
 Create a User (/api/create_user.php)
 
-Method: POST
+**Method:** POST
 
-**Required Variables:** $user_name, $display_name, $email, $title, $phone, $password, $passwordc,
+<dl>
+  <dt>Required Variables:</dt>
+  <dd>$user_name, $display_name, $email, $title, $phone, $password, $passwordc 
+  </dd>
+</dl>
 
-**Optional Variables:** [$comp_name, $comp_type, $comp_site, $referral, $tokenstr, $order, $admin, $add_groups,
-                         $skip_activation, $primary_group_id, $captcha, $spiderbro, $csrf_token]
-<table>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-</table>
+<dl>
+  <dt>Optional Variables:</dt>
+  <dd>$comp_name, $comp_type, $comp_site, $referral, $tokenstr, $order, $admin,
+      $add_groups, $skip_activation, $primary_group_id, $captcha, $spiderbro, $csrf_token  
+  </dd>
+</dl>
 If an Admin is creating a user ($admin)…
 Check if a user is logged in (F&D)*
 Check if CSRF** is valid (F&D)
