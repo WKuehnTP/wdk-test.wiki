@@ -1,4 +1,4 @@
-
+****
 Function:
 /models/secure_functions.php:createUser():
 Inputs: $user_name, $display_name, $email, $title, $phone, $comp_name, $comp_type, $comp_site, $password, $passwordc, $require_activation, $admin, $referral (default “trupro”)
