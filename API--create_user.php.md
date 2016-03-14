@@ -42,13 +42,11 @@ Otherwise
 
 Otherwise…
 <dl>
-<dd>Check for missing required variables, store the number of errors and create alerts<dd>
-<dd>If we’re not in Admin mode check spiderbro Honeypot for possible spam
-<dd>If no errors 
-If Admin is creating a user and $skip_activation is true, 
-
-or if it’s an invite ($invitation), or if it’s an enrollment order ($enroll)
-Do not require an activation email ($require_activation)
+<dd>Check for missing required variables, If any missing, store the number of errors and create alerts</dd>
+<dd>If we’re not in Admin mode check spiderbro Honeypot for possible spam</dd>
+<dd>If no errors and Admin is creating a user and skip_activation is true, or if it’s an invite ,</dd> 
+<dd>or if it’s an enrollment order, Do not require an activation email</dd>
+</dl> 
 Otherwise…
 Use the global setting on whether or not an activation email is required.
 Try to create the new user (/models/secure_functions.php:createUser())
