@@ -41,13 +41,10 @@ Otherwise
 </dd>
 
 Otherwise…
-
- title is default new user title.
-If there are any errors in the variables…
-addAlerts for missing required variables, store the number of errors ($error_count)
-If we’re not in Admin mode
-Check $spiderbro Honeypot is equal to its initial value “https://” (F&D)
-If no errors ($error_count)
+<dl>
+<dd>Check for missing required variables, store the number of errors and create alerts<dd>
+<dd>If we’re not in Admin mode check spiderbro Honeypot for possible spam
+<dd>If no errors 
 If Admin is creating a user and $skip_activation is true, 
 
 or if it’s an invite ($invitation), or if it’s an enrollment order ($enroll)
