@@ -1,5 +1,7 @@
 reate a User (/api/create_user.php)
 Method: POST
+This site was built using [GitHub Pages](https://pages.github.com/).
+
 Required Variables: $user_name, $display_name, $email, $title, $phone, $password, $passwordc,
 Optional Variables: [$comp_name, $comp_type, $comp_site, $referral, $tokenstr, $order, $admin, $add_groups, $skip_activation, $primary_group_id, $captcha, $spiderbro, $csrf_token]
 If an Admin is creating a user ($admin)…
@@ -29,4 +31,3 @@ Do not require an activation email ($require_activation)
 Otherwise…
 Use the global setting on whether or not an activation email is required.
 Try to create the new user (/models/secure_functions.php:createUser())
-
