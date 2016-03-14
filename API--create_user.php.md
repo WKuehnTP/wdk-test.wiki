@@ -21,12 +21,11 @@ Create a User (/api/create_user.php)  **UserFrosting
 <dt>Description:</dt>
 </dl>
 <dl>
-  <dd>If an Admin is creating a user ($admin) there must be a logged in user</dd>
+  <dd>If an Admin is creating a user there must be a logged in user</dd>
   <dd> Check if Cross-Site Request Forgery (CSRF) is valid </dd>
 </dl>
 
-Otherwise
- 
+Otherwise 
 
 <dl>
 <dd>Check if Master Account is set and registration is enabled </dd>
@@ -38,10 +37,12 @@ Otherwise
 <dd>invite’s ID , flag as invite </dd>
 <dd>If this registration is coming from an order </dd>
 <dd>Flag as an enrollment order </dd>
-<dd>If Admin is creating a user title is required</dd>
+<dd>IIf we're in admin mode, require title.  Otherwise, use the default title</dd>
 </dd>
+
 Otherwise…
-$title is default new user title.
+
+ title is default new user title.
 If there are any errors in the variables…
 addAlerts for missing required variables, store the number of errors ($error_count)
 If we’re not in Admin mode
