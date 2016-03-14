@@ -1,6 +1,9 @@
 Create a User (/api/create_user.php)
 
-**Method:** POST
+<dl>
+  <dt>Method:</dt>
+  <dd>$POST 
+  </dd>
 
 <dl>
   <dt>Required Variables:</dt>
